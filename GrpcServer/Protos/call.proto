@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcServer";
+
+package call;
+
+// The greeting service definition.
+service Caller {
+  // Sends a greeting
+  rpc CallMe (CallMeRequest) returns (CallMeReply);
+}
+
+// The request message containing the user's phone.
+message CallMeRequest {
+  string phone = 1;
+}
+
+// The response message containing the greetings with number.
+message CallMeReply {
+  string message = 1;
+}
